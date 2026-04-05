@@ -1,0 +1,37 @@
+{
+  "name": "openclaw-plugin-acp-command",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin that adds a /codex slash command as an ACP spawn shortcut.",
+  "type": "module",
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "acp",
+    "discord",
+    "codex"
+  ],
+  "license": "MIT",
+  "files": [
+    "README.md",
+    "index.ts",
+    "openclaw.plugin.json"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "openclaw": "2026.4.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

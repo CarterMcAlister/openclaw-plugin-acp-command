@@ -1,0 +1,50 @@
+{
+  "id": "codex-command",
+  "name": "Codex Command",
+  "description": "Adds a /codex command that dispatches /acp spawn codex --mode persistent --thread auto.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "agentId": {
+        "type": "string"
+      },
+      "mode": {
+        "type": "string",
+        "enum": ["persistent", "oneshot"]
+      },
+      "thread": {
+        "type": "string",
+        "enum": ["auto", "here", "off"]
+      },
+      "cwd": {
+        "type": "string"
+      },
+      "label": {
+        "type": "string"
+      }
+    }
+  },
+  "uiHints": {
+    "agentId": {
+      "label": "ACP Harness",
+      "help": "ACP harness id to spawn when /codex is invoked. Defaults to codex."
+    },
+    "mode": {
+      "label": "Session Mode",
+      "help": "ACP runtime mode to use for /codex. Defaults to persistent."
+    },
+    "thread": {
+      "label": "Thread Mode",
+      "help": "Discord thread binding mode for /codex. Defaults to auto."
+    },
+    "cwd": {
+      "label": "Working Directory",
+      "help": "Optional default cwd passed to the ACP session."
+    },
+    "label": {
+      "label": "Session Label",
+      "help": "Optional label applied to spawned ACP sessions."
+    }
+  }
+}
